@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOVA — путешествия к звёздам</title>
+    <meta name="description" content="Космический лендинг с интерактивной 3D-сценой на Three.js: морфящаяся планета, орбитальная луна и звёздное поле." />
+  </head>
+  <body>
+    <!-- 3D-сцена на фоне -->
+    <canvas id="scene"></canvas>
+
+    <!-- Контент поверх сцены -->
+    <div class="content">
+      <header class="topbar">
+        <a class="logo" href="#hero">◗ NOVA</a>
+        <nav class="menu">
+          <a href="#destinations">Направления</a>
+          <a href="#experience">Опыт</a>
+          <a href="#join">Полёт</a>
+        </nav>
+      </header>
+
+      <section class="hero" id="hero">
+        <p class="hero__eyebrow">КОСМИЧЕСКИЙ ТУРИЗМ · 2026</p>
+        <h1 class="hero__title">Путешествия<br />за пределы Земли</h1>
+        <p class="hero__lead">
+          Орбитальные станции, лунные базы и полёты к дальним мирам.
+          Исследуй живую 3D-сцену — двигай мышью, листай вниз.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#join">Забронировать полёт</a>
+          <a class="btn btn--ghost" href="#destinations">Смотреть направления</a>
+        </div>
+        <div class="scroll-hint">▼ листай</div>
+      </section>
+
+      <section class="panel" id="destinations">
+        <h2 class="panel__title">Направления</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="card__tag">Низкая орбита</span>
+            <h3>Станция «Аврора»</h3>
+            <p>Сутки в невесомости с видом на восходы каждые 90 минут.</p>
+            <span class="card__price">от 12 дней</span>
+          </article>
+          <article class="card">
+            <span class="card__tag">Спутник</span>
+            <h3>Лунная база «Селена»</h3>
+            <p>Прогулки по реголиту и взгляд на Землю с расстояния 384 000 км.</p>
+            <span class="card__price">от 21 дня</span>
+          </article>
+          <article class="card">
+            <span class="card__tag">Дальний космос</span>
+            <h3>Орбита Марса</h3>
+            <p>Экспедиция к красной планете для самых смелых путешественников.</p>
+            <span class="card__price">от 8 месяцев</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel panel--split" id="experience">
+        <div class="panel__text">
+          <h2 class="panel__title">Опыт за гранью воображения</h2>
+          <p>
+            Каждый полёт — это месяцы подготовки, корабль нового поколения и команда,
+            которая делала невозможное. 3D-сцена слева живёт в реальном времени:
+            планета дышит, звёзды мерцают, луна идёт по орбите.
+          </p>
+          <ul class="bullets">
+            <li>Тренировки в центрифуге и бассейне невесомости</li>
+            <li>Полный медицинский и психологический супровод</li>
+            <li>Связь с Землёй 24/7 и прямые трансляции</li>
+          </ul>
+        </div>
+        <div class="panel__spacer" aria-hidden="true"></div>
+      </section>
+
+      <section class="join" id="join">
+        <h2 class="join__title">Готов оторваться от Земли?</h2>
+        <p class="join__lead">Оставь заявку — и мы подберём твой первый маршрут к звёздам.</p>
+        <form class="join__form" id="form">
+          <input type="email" required placeholder="твой e-mail" aria-label="e-mail" />
+          <button class="btn btn--primary" type="submit">Получить приглашение</button>
+        </form>
+        <p class="join__note" id="formNote" hidden>Спасибо! Мы свяжемся с тобой 🚀</p>
+      </section>
+
+      <footer class="footer">
+        <span>◗ NOVA · 2026</span>
+        <span>Сделано на Three.js</span>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
